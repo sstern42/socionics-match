@@ -326,9 +326,9 @@ export default function Home() {
         {!session && (
           <p className="fade-up-4" style={{ fontSize: '0.82rem', color: 'var(--muted)', marginTop: '-0.25rem' }}>
             New to Socionics?{' '}
-            <button onClick={() => { window.umami?.track('si-link-home'); setWebviewUrl('https://socionicsinsight.com') }} style={{ color: 'var(--accent)', textDecoration: 'none', background: 'none', border: 'none', cursor: 'pointer', padding: 0, fontSize: 'inherit' }}>
+            <a href="https://www.socionicsinsight.com/" onClick={(e) => { e.preventDefault(); window.umami?.track('si-link-home'); setWebviewUrl('https://www.socionicsinsight.com/') }} style={{ color: 'var(--accent)', textDecoration: 'none', cursor: 'pointer' }}>
               Start here →
-            </button>
+            </a>
             {' '}&nbsp;·&nbsp;{' '}
             <Link to="/network" style={{ color: 'var(--accent)', textDecoration: 'none' }}>
               Browse the network →
