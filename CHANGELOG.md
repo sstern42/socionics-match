@@ -4,6 +4,13 @@ All notable changes to [socion.app](https://socion.app). Newest first.
 
 ---
 
+## 28 November 2026
+
+### Changed
+- **Socionics Insight links**: the signed-out home page's "New to Socionics? Start here" was a button, which search engines do not follow. It is now a real link to `https://www.socionicsinsight.com/` that still opens the in-app webview on click (same `si-link-home` event). The About page and footer links point at `www.socionicsinsight.com` directly, saving the redirect from the bare domain.
+
+---
+
 ## 6 November 2026
 
 ### Added

@@ -137,7 +137,7 @@ export default function About() {
               Socion was built by Spencer Stern, solo, from scratch, in early 2026. Spencer is the
               founder of{' '}
               <a
-                href="https://socionicsinsight.com"
+                href="https://www.socionicsinsight.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-umami-event="si-click"
